@@ -115,3 +115,8 @@ class TestCorpus:
         trechos = carregar(raiz)
         assert len({t.fonte for t in trechos}) >= 20
         assert all(t.fonte.endswith(".md") for t in trechos)
+
+    def test_documentacao_do_proprio_assistente_fica_fora(self):
+        """Regressão do vazamento: a doc do P10 cita as perguntas de avaliação."""
+        raiz = Path(__file__).resolve().parents[2]
+        assert not any(t.fonte.startswith("p10-") for t in carregar(raiz))

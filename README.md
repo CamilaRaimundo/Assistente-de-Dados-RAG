@@ -102,13 +102,17 @@ uv run python -m assistente_dados perguntar "Como o drift é medido?"
 uv run pytest p10-assistente-dados-rag
 ```
 
-39 testes, nenhum chama a internet: BM25 e RRF à mão, divisão por títulos,
+40 testes, nenhum chama a internet: BM25 e RRF à mão, divisão por títulos,
 corpus fora da raiz recusado, os dois modos de resposta, dublê da API para
 recusa, corte, 429 e queda de conexão, injeção de instrução, e a avaliação sobre
 a documentação real como regressão.
 
 ## Limites
 
+- A documentação do próprio P10 fica fora do corpus. Ela cita as perguntas de
+  avaliação como exemplo, e com ela dentro a recusa de pergunta fora do assunto
+  caía de 100% para 80%: era o conjunto de teste vazando para o corpus. O teste
+  de regressão pegou, e outro teste impede que volte.
 - O corte de cobertura (45%) foi escolhido sobre o mesmo conjunto que o avalia,
   e o conjunto é pequeno: há risco de sobreajuste. Com mais perguntas, separar
   calibração e teste.

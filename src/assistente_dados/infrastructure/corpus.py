@@ -25,6 +25,12 @@ PADROES = (
     "*/docs/*.md",
     "*/docs/adr/*.md",
 )
+# A documentação do próprio assistente fica fora do corpus: ela descreve o
+# assistente, não os projetos, e cita as perguntas de avaliação como exemplo.
+# Com ela dentro, "receita de bolo de cenoura" achava os próprios termos e a
+# recusa de pergunta fora do assunto caía de 100% para 80%. É vazamento do
+# conjunto de teste para o corpus, o mesmo erro de vazamento de um modelo.
+EXCLUIDOS = ("p10-assistente-dados-rag/",)
 MAX_BYTES = 512 * 1024
 MAX_CARACTERES_POR_TRECHO = 1_800
 TITULO = re.compile(r"^(#{1,3})\s+(.*)$")
@@ -102,6 +108,8 @@ def carregar(raiz: Path, padroes: Iterable[str] = PADROES) -> list[Trecho]:
     trechos: list[Trecho] = []
     for caminho in arquivos(raiz, padroes):
         fonte = caminho.relative_to(raiz).as_posix()
+        if fonte.startswith(EXCLUIDOS):
+            continue
         for titulo, conteudo in dividir(caminho.read_text(encoding="utf-8")):
             trechos.append(Trecho(len(trechos), fonte, titulo, conteudo))
     return trechos
