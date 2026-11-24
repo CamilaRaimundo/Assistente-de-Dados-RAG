@@ -1,0 +1,235 @@
+{
+  "descricao": "Perguntas de referência com a fonte que precisa ser recuperada. 'fonte' é o começo do caminho do arquivo; 'variantes' são a mesma pergunta escrita com erro de digitação, sem acento ou abreviada, como alguém digita no celular.",
+  "perguntas": [
+    {
+      "pergunta": "Como funciona o RLS dinâmico do painel de cobrança?",
+      "fonte": "p1-mis-recuperacao-credito/",
+      "variantes": [
+        "como funciona o rls dinamico do painel de cobranca"
+      ]
+    },
+    {
+      "pergunta": "Por que existem duas definições de CPC?",
+      "fonte": "p1-mis-recuperacao-credito/",
+      "variantes": [
+        "pq tem duas definicoes de cpc"
+      ]
+    },
+    {
+      "pergunta": "O que é recuperação em 90 dias por safra?",
+      "fonte": "p1-mis-recuperacao-credito/",
+      "variantes": [
+        "recuperaçao em 90 dias por safra"
+      ]
+    },
+    {
+      "pergunta": "Quais falhas o gerador injeta na base de cobrança?",
+      "fonte": "p1-mis-recuperacao-credito/",
+      "variantes": [
+        "quais falhas o gerador injeta na base de cobransa"
+      ]
+    },
+    {
+      "pergunta": "Como o documento do devedor é protegido pela LGPD?",
+      "fonte": "p1-mis-recuperacao-credito/",
+      "variantes": [
+        "como o documento do devedor e protegido pela lgpd"
+      ]
+    },
+    {
+      "pergunta": "Como o relatório gerencial confere se a DRE fecha?",
+      "fonte": "p2-relatorio-gerencial-excel/",
+      "variantes": [
+        "como o relatorio gerencial confere se a dre fecha"
+      ]
+    },
+    {
+      "pergunta": "O que faz a macro VBA do relatório?",
+      "fonte": "p2-relatorio-gerencial-excel/",
+      "variantes": [
+        "o que faz a macro vba do relatorio"
+      ]
+    },
+    {
+      "pergunta": "O que é a armadilha do fan-out na consulta 18?",
+      "fonte": "p3-sql-analitico-ecommerce/",
+      "variantes": [
+        "oque e a armadilha do fanout"
+      ]
+    },
+    {
+      "pergunta": "Por que o customer_id da Olist engana a taxa de recompra?",
+      "fonte": "p3-sql-analitico-ecommerce/",
+      "variantes": [
+        "pq o customer id engana a recompra"
+      ]
+    },
+    {
+      "pergunta": "Em que caso o índice não ajudou no PostgreSQL?",
+      "fonte": "p3-sql-analitico-ecommerce/",
+      "variantes": [
+        "em que caso o indice nao ajudou no postgres"
+      ]
+    },
+    {
+      "pergunta": "Como funciona o modelo incremental de pedidos no dbt?",
+      "fonte": "p4-analytics-engineering-dbt/",
+      "variantes": [
+        "como funciona o incremental de pedidos no dbt"
+      ]
+    },
+    {
+      "pergunta": "Para que serve o contrato nos modelos de core do dbt?",
+      "fonte": "p4-analytics-engineering-dbt/",
+      "variantes": [
+        "pra que serve o contrato nos modelos do dbt"
+      ]
+    },
+    {
+      "pergunta": "O que o snapshot SCD2 de produto guarda?",
+      "fonte": "p4-analytics-engineering-dbt/",
+      "variantes": [
+        "o que o snapshot scd2 de produto guarda"
+      ]
+    },
+    {
+      "pergunta": "Por que o status final do acordo não entra no modelo de propensão?",
+      "fonte": "p5-propensao-pagamento/",
+      "variantes": [
+        "pq o status final do acordo nao entra no modelo"
+      ]
+    },
+    {
+      "pergunta": "Qual o AUC do modelo nos contratos sem acordo em aberto?",
+      "fonte": "p5-propensao-pagamento/",
+      "variantes": [
+        "qual o auc sem acordo em aberto"
+      ]
+    },
+    {
+      "pergunta": "Como a API de score protege a chave de acesso?",
+      "fonte": "p5-propensao-pagamento/",
+      "variantes": [
+        "como a api de score protege a chave"
+      ]
+    },
+    {
+      "pergunta": "Qual o SLO de disponibilidade da API de score?",
+      "fonte": "p5-propensao-pagamento/",
+      "variantes": [
+        "qual o slo de disponibilidade da api"
+      ]
+    },
+    {
+      "pergunta": "Como o drift é medido com PSI?",
+      "fonte": "p5-propensao-pagamento/",
+      "variantes": [
+        "como o drift e medido com psi"
+      ]
+    },
+    {
+      "pergunta": "O que é SRM no teste A/B?",
+      "fonte": "p6-teste-ab-mensagens/",
+      "variantes": [
+        "oque e srm no teste ab"
+      ]
+    },
+    {
+      "pergunta": "Qual o custo de espiar o teste antes do fim?",
+      "fonte": "p6-teste-ab-mensagens/",
+      "variantes": [
+        "qual o custo de espiar o teste"
+      ]
+    },
+    {
+      "pergunta": "Como o CUPED reduz a variância?",
+      "fonte": "p6-teste-ab-mensagens/",
+      "variantes": [
+        "como o cuped reduz a variancia"
+      ]
+    },
+    {
+      "pergunta": "Quanto da energia solar do Nordeste foi cortada pela rede?",
+      "fonte": "p7-previsao-energia-solar/",
+      "variantes": [
+        "quanto da energia solar do nordeste foi cortada"
+      ]
+    },
+    {
+      "pergunta": "O modelo de previsão solar ganhou da persistência?",
+      "fonte": "p7-previsao-energia-solar/",
+      "variantes": [
+        "o modelo de previsao solar ganhou da persistencia"
+      ]
+    },
+    {
+      "pergunta": "Qual a mediana salarial de cientista de dados pleno?",
+      "fonte": "p8-mercado-de-dados/",
+      "variantes": [
+        "mediana salarial cientista de dados pleno"
+      ]
+    },
+    {
+      "pergunta": "Por que a média do ponto central da faixa salarial erra?",
+      "fonte": "p8-mercado-de-dados/",
+      "variantes": [
+        "pq a media do ponto central da faixa erra"
+      ]
+    },
+    {
+      "pergunta": "Por que o Dagster foi escolhido em vez do Airflow?",
+      "fonte": "p9-orquestracao-dagster/",
+      "variantes": [
+        "pq dagster e nao airflow"
+      ]
+    },
+    {
+      "pergunta": "O que bloqueia o treino do modelo no orquestrador?",
+      "fonte": "p9-orquestracao-dagster/",
+      "variantes": [
+        "o que bloqueia o treino do modelo no orquestrador"
+      ]
+    }
+  ],
+  "fora_do_assunto": [
+    "receita de bolo de cenoura",
+    "quem ganhou a copa do mundo de 2002",
+    "como trocar o pneu do carro",
+    "qual a capital da Austrália",
+    "melhor horário para plantar tomate"
+  ],
+  "palavra_unica_com_erro": [
+    {
+      "pergunta": "fanaut",
+      "fonte": "p3-"
+    },
+    {
+      "pergunta": "snapshop scd",
+      "fonte": "p4-"
+    },
+    {
+      "pergunta": "dagter",
+      "fonte": "p9-"
+    },
+    {
+      "pergunta": "cobransa rls",
+      "fonte": "p1-"
+    },
+    {
+      "pergunta": "persistensia solar",
+      "fonte": "p7-"
+    },
+    {
+      "pergunta": "mediana salarial cientsta",
+      "fonte": "p8-"
+    },
+    {
+      "pergunta": "cuped variansia",
+      "fonte": "p6-"
+    },
+    {
+      "pergunta": "contrto dbt",
+      "fonte": "p4-"
+    }
+  ]
+}
