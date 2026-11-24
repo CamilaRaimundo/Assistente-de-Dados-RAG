@@ -1,0 +1,104 @@
+{
+  "citacoes_validas": 1.0,
+  "dados": "documentação do próprio portfólio",
+  "projeto": "p10-assistente-dados-rag",
+  "recuperacao": {
+    "com_erro": {
+      "caractere": {
+        "errou": [],
+        "mrr": 0.9537037037037037,
+        "recall": {
+          "1": 0.9259259259259259,
+          "3": 0.9629629629629629,
+          "5": 1.0
+        }
+      },
+      "hibrido": {
+        "errou": [],
+        "mrr": 0.9814814814814815,
+        "recall": {
+          "1": 0.9629629629629629,
+          "3": 1.0,
+          "5": 1.0
+        }
+      },
+      "palavra": {
+        "errou": [],
+        "mrr": 0.9814814814814815,
+        "recall": {
+          "1": 0.9629629629629629,
+          "3": 1.0,
+          "5": 1.0
+        }
+      }
+    },
+    "palavra_unica_com_erro": {
+      "caractere": {
+        "errou": [],
+        "mrr": 0.9375,
+        "recall": {
+          "1": 0.875,
+          "3": 1.0,
+          "5": 1.0
+        }
+      },
+      "hibrido": {
+        "errou": [
+          "fanaut"
+        ],
+        "mrr": 0.7916666666666666,
+        "recall": {
+          "1": 0.75,
+          "3": 0.875,
+          "5": 0.875
+        }
+      },
+      "palavra": {
+        "errou": [
+          "fanaut",
+          "dagter"
+        ],
+        "mrr": 0.75,
+        "recall": {
+          "1": 0.75,
+          "3": 0.75,
+          "5": 0.75
+        }
+      }
+    },
+    "sem_erro": {
+      "caractere": {
+        "errou": [
+          "Para que serve o contrato nos modelos de core do dbt?"
+        ],
+        "mrr": 0.9444444444444444,
+        "recall": {
+          "1": 0.9259259259259259,
+          "3": 0.9629629629629629,
+          "5": 0.9629629629629629
+        }
+      },
+      "hibrido": {
+        "errou": [],
+        "mrr": 0.9814814814814815,
+        "recall": {
+          "1": 0.9629629629629629,
+          "3": 1.0,
+          "5": 1.0
+        }
+      },
+      "palavra": {
+        "errou": [],
+        "mrr": 0.9814814814814815,
+        "recall": {
+          "1": 0.9629629629629629,
+          "3": 1.0,
+          "5": 1.0
+        }
+      }
+    }
+  },
+  "recusa_fora_do_assunto": 1.0,
+  "responde_no_assunto": 0.9629629629629629,
+  "trechos": 334
+}
