@@ -1,0 +1,38 @@
+# P10: Assistente de perguntas sobre a documentação do portfólio (RAG).
+#
+# Recuperação híbrida (BM25 por palavra e TF-IDF por n-grama de caractere,
+# fundidos por RRF), resposta com citação obrigatória, avaliação no CI e
+# defesa contra injeção de instrução nos documentos. Com chave da API, a
+# resposta é gerada pelo modelo com citação nativa; sem chave, é extrativa.
+
+[project]
+name = "assistente-dados-rag"
+version = "1.0.0"
+description = "P10: RAG sobre a documentação do portfólio, com avaliação e citação obrigatória"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "shared",
+    "anthropic>=1.0",
+    "numpy>=2.0",
+    "scikit-learn>=1.5",
+    "typer>=0.15",
+    "rich>=13.9",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/assistente_dados"]
+
+[tool.uv.sources]
+shared = { workspace = true }
+
+[tool.coverage.run]
+source_pkgs = ["assistente_dados"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 85
