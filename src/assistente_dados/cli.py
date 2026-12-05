@@ -31,7 +31,8 @@ app = typer.Typer(
 )
 console = Console()
 
-RAIZ_PADRAO = Path(__file__).resolve().parents[3]
+# Retrato da documentação do portfólio (ver corpus/LEIA-ME.md).
+RAIZ_PADRAO = Path(__file__).resolve().parents[2] / "corpus"
 PERGUNTAS = Path(__file__).resolve().parents[2] / "avaliacao" / "perguntas.json"
 
 

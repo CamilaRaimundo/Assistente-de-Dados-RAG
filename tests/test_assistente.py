@@ -147,11 +147,11 @@ class TestAvaliacaoReal:
 
     @pytest.fixture(scope="class")
     def relatorio(self):
-        raiz = Path(__file__).resolve().parents[2]
+        raiz = Path(__file__).resolve().parents[1] / "corpus"
         from assistente_dados.infrastructure.corpus import carregar
 
         conjunto = avaliacao.carregar(
-            raiz / "p10-assistente-dados-rag" / "avaliacao" / "perguntas.json"
+            Path(__file__).resolve().parents[1] / "avaliacao" / "perguntas.json"
         )
         return avaliacao.avaliar(Indice(carregar(raiz)), conjunto)
 
