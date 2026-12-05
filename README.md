@@ -1,8 +1,8 @@
-# P10. Assistente de dados com RAG, avaliação e citação obrigatória
+# Assistente de Dados com RAG
 
-[![CI](https://github.com/CamilaRaimundo/p10-assistente-dados-rag/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CamilaRaimundo/p10-assistente-dados-rag/actions/workflows/ci.yml)
+[![CI](https://github.com/CamilaRaimundo/Assistente-de-Dados-RAG/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CamilaRaimundo/Assistente-de-Dados-RAG/actions/workflows/ci.yml)
 
-Parte do [portfólio de BI e ciência de dados](https://github.com/CamilaRaimundo/portfolio-dados) de Camila Pereira Raimundo. Site do projeto: [camila-raimundo-p10.vercel.app](https://camila-raimundo-p10.vercel.app).
+Parte do [Portfólio de Ciência de Dados](https://github.com/CamilaRaimundo/Portfolio-Ciencia-de-Dados) de Camila Pereira Raimundo. Site do projeto: [assistente-de-dados-rag.vercel.app](https://assistente-de-dados-rag.vercel.app).
 
 Responde perguntas em português sobre a documentação dos projetos deste
 portfólio, sempre com a fonte. Com chave da API, a resposta é gerada pelo
@@ -122,7 +122,7 @@ a documentação real como regressão.
 
 ## Limites
 
-- A documentação do próprio P10 fica fora do corpus. Ela cita as perguntas de
+- A documentação do próprio Assistente com RAG fica fora do corpus. Ela cita as perguntas de
   avaliação como exemplo, e com ela dentro a recusa de pergunta fora do assunto
   caía de 100% para 80%: era o conjunto de teste vazando para o corpus. O teste
   de regressão pegou, e outro teste impede que volte.
