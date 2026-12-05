@@ -1,12 +1,18 @@
 # P10. Assistente de dados com RAG, avaliação e citação obrigatória
 
+[![CI](https://github.com/CamilaRaimundo/p10-assistente-dados-rag/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CamilaRaimundo/p10-assistente-dados-rag/actions/workflows/ci.yml)
+
+Parte do [portfólio de BI e ciência de dados](https://github.com/CamilaRaimundo/portfolio-dados) de Camila Pereira Raimundo. Página do projeto no site: [camila-raimundo.vercel.app/p10](https://camila-raimundo.vercel.app/p10).
+
 Responde perguntas em português sobre a documentação dos projetos deste
 portfólio, sempre com a fonte. Com chave da API, a resposta é gerada pelo
 modelo com **citação nativa e obrigatória**; sem chave, ou se o modelo falhar,
 a resposta é **extrativa**, montada com frases dos próprios documentos.
 
-> **Dados:** a própria documentação do repositório (READMEs, guias, ADRs e
-> documentos de operação). Nenhum dado pessoal.
+> **Dados:** a própria documentação do portfólio (READMEs, guias, ADRs e
+> documentos de operação dos onze projetos), num retrato de 05/12/2026 em
+> [`corpus/`](corpus): 37 arquivos, 363 trechos. O retrato deixa a avaliação
+> reproduzível mesmo com cada projeto no seu repositório. Nenhum dado pessoal.
 
 ## Por que este projeto existe
 
@@ -93,8 +99,7 @@ flowchart LR
 ## Como rodar
 
 ```bash
-uv sync --all-packages --all-groups
-cd p10-assistente-dados-rag
+uv sync --all-groups
 
 uv run python -m assistente_dados perguntar "Por que o Dagster e não o Airflow?"
 uv run python -m assistente_dados avaliar
@@ -107,7 +112,7 @@ uv run python -m assistente_dados perguntar "Como o drift é medido?"
 ## Como testar
 
 ```bash
-uv run pytest p10-assistente-dados-rag
+uv run pytest
 ```
 
 40 testes, nenhum chama a internet: BM25 e RRF à mão, divisão por títulos,
