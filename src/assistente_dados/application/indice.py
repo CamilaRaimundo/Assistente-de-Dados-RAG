@@ -86,6 +86,14 @@ class Indice:
             escolhidos = [(i, caractere[i]) for i in ordem(caractere)[:k]]
         else:
             caractere = self._por_caractere(pergunta)
-            listas = [ordem(palavra)[:PROFUNDIDADE], ordem(caractere)[:PROFUNDIDADE]]
+            # Só entra na fusão o trecho que a busca de fato achou. Com a
+            # palavra digitada errado, o BM25 dá zero para todo trecho, e a
+            # "lista" dele vira os 30 primeiros arquivos em ordem alfabética.
+            # O RRF pontua posição, não nota, então esse ruído empurrava a
+            # resposta certa da busca por caractere para baixo.
+            listas = [
+                [i for i in ordem(notas)[:PROFUNDIDADE] if notas[i] > 0]
+                for notas in (palavra, caractere)
+            ]
             escolhidos = fundir_por_posicao(listas)[:k]
         return [Achado(self.trechos[i], nota, palavra[i]) for i, nota in escolhidos]

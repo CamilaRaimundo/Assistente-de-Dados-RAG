@@ -25,8 +25,8 @@ saem de `resultados/resultados.json`.
 | Busca | Perguntas normais (R@3 / MRR) | Com erro de digitação | Palavra única errada |
 | --- | ---: | ---: | ---: |
 | BM25 por palavra | 1,00 / 0,981 | 1,00 / 0,981 | 0,75 / 0,750 |
-| TF-IDF por caractere | 0,96 / 0,944 | 0,96 / 0,954 | 1,00 / 0,938 |
-| **Híbrida (RRF)** | **1,00 / 0,981** | **1,00 / 0,981** | **0,88 / 0,792** |
+| TF-IDF por caractere | 0,96 / 0,944 | 0,96 / 0,952 | 1,00 / 0,938 |
+| **Híbrida (RRF)** | **1,00 / 0,981** | **1,00 / 0,981** | **1,00 / 0,938** |
 
 | Comportamento | Valor |
 | --- | ---: |
@@ -37,9 +37,17 @@ saem de `resultados/resultados.json`.
 **A leitura honesta:** nas perguntas normais, a busca híbrida **empata** com o
 BM25. A normalização (sem acento, minúscula) já absorve a maior parte dos erros
 de digitação. O híbrido só ganha quando a pergunta tem uma palavra-chave e ela
-vem errada ("dagter", "fanaut"): de 75% para 88%. A busca por caractere sozinha
-seria a melhor nesse caso, mas é a pior nas perguntas normais. O híbrido é o
-meio-termo que não perde em nenhum dos dois.
+vem errada ("dagter", "fanaut"): de 75% para 100% no top 3. A busca por
+caractere sozinha empata com ele nesse caso, mas é a pior nas perguntas
+normais. O híbrido é o único que não perde em nenhum dos dois.
+
+**Defeito achado pelo teste de regressão.** Com a documentação crescendo de
+334 para 363 trechos, o híbrido caiu para 75% na palavra única errada, igual
+ao BM25, e o teste que exige que ele ganhe falhou. A causa: com a palavra
+errada, o BM25 dá nota zero a todo trecho, mas os 30 primeiros dessa lista de
+zeros ainda entravam na fusão. Como o RRF pontua posição e não nota, arquivo
+sem relação nenhuma empurrava a resposta certa para baixo. Agora só entra na
+fusão o trecho que a busca de fato achou.
 
 ## Como funciona
 

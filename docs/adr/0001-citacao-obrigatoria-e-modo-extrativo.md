@@ -18,7 +18,7 @@ encontrei". O projeto também precisa rodar e ser testado sem chave de API.
    Nunca inventa, porque só usa frase que existe. Alternativa recusada: devolver
    erro quando não há modelo.
 3. **Busca híbrida BM25 + TF-IDF de caractere com RRF.** A avaliação mostrou
-   empate com o BM25 nas perguntas normais e ganho (75% para 88%) na palavra
+   empate com o BM25 nas perguntas normais e ganho (75% para 100%) na palavra
    única com erro. Alternativa considerada: embeddings densos. Ficou de fora por
    exigir modelo baixado ou serviço pago; com corpus de 30 documentos, a busca
    lexical acerta 100% no top 3, e o ganho do denso não pagaria o custo.
