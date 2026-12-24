@@ -1,7 +1,7 @@
-"""Linha de comando do P10.
+"""Linha de comando do Assistente com RAG.
 
-    p10 perguntar "texto"   responde com citação (gerado com chave, extrativo sem)
-    p10 avaliar             roda o conjunto de avaliação e grava os resultados
+    python -m assistente_dados perguntar "texto"   responde com citação (gerado com chave, extrativo sem)
+    python -m assistente_dados avaliar             roda o conjunto de avaliação e grava os resultados
 
 A chave da API vem do ambiente (`ANTHROPIC_API_KEY` ou perfil do `ant auth
 login`), nunca de argumento: argumento fica no histórico do terminal.
@@ -26,9 +26,7 @@ from shared.execucao import atual, medir
 from shared.registro import configurar
 from shared.resultados import gravar_resultados
 
-app = typer.Typer(
-    help="P10: assistente de dados com RAG.", no_args_is_help=True, add_completion=False
-)
+app = typer.Typer(help="Assistente de dados com RAG.", no_args_is_help=True, add_completion=False)
 console = Console()
 
 # Retrato da documentação do portfólio (ver corpus/LEIA-ME.md).
@@ -67,7 +65,7 @@ def perguntar(
 
 
 @app.command("avaliar")
-@medir("p10", "avaliar")
+@medir("assistente_rag", "avaliar")
 def avaliar_comando(
     raiz: Annotated[Path, typer.Option()] = RAIZ_PADRAO,
     destino: Annotated[Path, typer.Option()] = Path("resultados/resultados.json"),
@@ -86,7 +84,7 @@ def avaliar_comando(
     )
     gravar_resultados(
         {
-            "projeto": "p10-assistente-dados-rag",
+            "projeto": "Assistente-de-Dados-RAG",
             "dados": "documentação do próprio portfólio",
             "trechos": len(trechos),
             "recuperacao": {

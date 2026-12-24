@@ -2,4 +2,4 @@
 
 from assistente_dados.cli import app
 
-app(prog_name="p10")
+app(prog_name="assistente-rag")

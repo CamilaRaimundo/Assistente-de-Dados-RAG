@@ -25,7 +25,7 @@ from assistente_dados.application import extrativo, gerativo
 from assistente_dados.application.indice import Indice, Modo
 from assistente_dados.application.resposta import ModoDeResposta, Resposta
 
-_log = logging.getLogger("p10.assistente")
+_log = logging.getLogger("assistente_rag.assistente")
 
 MIN_CARACTERES = 3
 MAX_CARACTERES = 500
