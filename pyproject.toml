@@ -1,4 +1,4 @@
-# P10: Assistente de perguntas sobre a documentação do portfólio (RAG).
+# Assistente de perguntas sobre a documentação do portfólio (RAG).
 #
 # Recuperação híbrida (BM25 por palavra e TF-IDF por n-grama de caractere,
 # fundidos por RRF), resposta com citação obrigatória, avaliação no CI e
@@ -8,7 +8,7 @@
 [project]
 name = "assistente-dados-rag"
 version = "1.0.0"
-description = "P10: RAG sobre a documentação do portfólio, com avaliação e citação obrigatória"
+description = "RAG sobre a documentação do portfólio, com avaliação e citação obrigatória"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "shared",

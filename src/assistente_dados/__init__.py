@@ -1,1 +1,1 @@
-"""P10: assistente de dados com RAG."""
+"""Assistente de dados com RAG."""

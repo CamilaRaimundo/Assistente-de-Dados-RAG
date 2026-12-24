@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://assistente-de-dados-rag.vercel.app/sitemap.xml

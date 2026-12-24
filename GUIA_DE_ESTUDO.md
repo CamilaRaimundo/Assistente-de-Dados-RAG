@@ -1,4 +1,4 @@
-# Guia de estudo do P10
+# Guia de estudo do Assistente com RAG
 
 RAG é a sigla mais pedida em vaga de IA generativa. Este guia explica cada peça
 com palavras simples e mostra como falar dela numa entrevista.

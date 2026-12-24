@@ -1,7 +1,7 @@
 {
   "citacoes_validas": 1.0,
   "dados": "documentação do próprio portfólio",
-  "projeto": "p10-assistente-dados-rag",
+  "projeto": "Assistente-de-Dados-RAG",
   "recuperacao": {
     "com_erro": {
       "caractere": {
