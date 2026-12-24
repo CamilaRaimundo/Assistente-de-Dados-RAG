@@ -14,6 +14,8 @@ a resposta é **extrativa**, montada com frases dos próprios documentos.
 > [`corpus/`](corpus): 37 arquivos, 363 trechos. O retrato deixa a avaliação
 > reproduzível mesmo com cada projeto no seu repositório. Nenhum dado pessoal.
 
+![A busca por caractere salva a palavra digitada errado, onde a busca por palavra se perde.](docs/resultado.png)
+
 ## Por que este projeto existe
 
 Vagas de cientista de dados em 2026 pedem IA generativa: RAG, avaliação
